@@ -1,3 +1,0 @@
-1,Send email,Completed
-2,Complete Assignments,Pending
-3,Attend meeting,Pending
